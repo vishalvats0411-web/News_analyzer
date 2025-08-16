@@ -1,0 +1,12 @@
+tensorflow
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+nbformat
+nltk
+spacy
+wordcloud
+gensim
+scikit-learn
